@@ -1,0 +1,4 @@
+- [x] Harden Streamlit app against empty/noisy datasets (outlier removal + small dataset guards)
+- [x] Update requirements.txt to minimal correct dependencies
+- [x] Update README.md with run command
+- [x] Run `pip install -r requirements.txt` and `streamlit run app.py` sanity check
